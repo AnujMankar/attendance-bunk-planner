@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance & Bunk Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📚 Attendance & Bunk Planner</h1>
+
+<button id="themeBtn" onclick="toggleTheme()">🌙 Dark Mode</button>
+
+<div class="input-section">
+    <input type="text" id="subject" placeholder="📘 Subject Name">
+    <input type="number" id="total" placeholder="📝 Total Lectures">
+    <input type="number" id="attended" placeholder="✅ Attended Lectures">
+    <button onclick="addSubject()">➕ Add Subject</button>
+</div>
+
+<p class="rule-note">* 75% attendance rule applied</p>
+
+<table>
+    <thead>
+        <tr>
+            <th>Subject</th>
+            <th>Total</th>
+            <th>Attended</th>
+            <th>%</th>
+            <th>Bunk / Attend Info</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>

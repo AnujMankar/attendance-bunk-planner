@@ -1,0 +1,72 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+    text-align: center;
+    margin: 0;
+    padding: 10px;
+}
+
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+input, button {
+    width: 90%;
+    max-width: 300px;
+    padding: 10px;
+    margin: 5px;
+    font-size: 16px;
+}
+
+button {
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid gray;
+    padding: 8px;
+}
+
+.safe {
+    color: green;
+    font-weight: bold;
+}
+
+.shortage {
+    color: red;
+    font-weight: bold;
+}
+
+.safe-row {
+    background-color: #e6ffe6;   /* light green */
+}
+
+.shortage-row {
+    background-color: #ffe6e6;  /* light red */
+}
+
+/* Dark mode support */
+.dark-mode .safe-row {
+    background-color: #1f3d1f;
+}
+
+.dark-mode .shortage-row {
+    background-color: #3d1f1f;
+}
+
+.rule-note {
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 10px;
+    opacity: 0.8;
+}
+
+
